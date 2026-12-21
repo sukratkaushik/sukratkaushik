@@ -2,7 +2,7 @@
 
 **AI infrastructure and apps. Designed, built, shipped.**
 
-Principal Consultant in cloud infrastructure at SAP (Walldorf, Germany). 19+ years across every layer AI runs on: mobile networks (GSM, 3G/4G), enterprise IT, public and sovereign cloud, and now agentic AI systems. I take problems from a spreadsheet and a meeting to a system in production.
+Principal Consultant in cloud infrastructure at SAP (Walldorf, Germany). 20+ years across every layer AI runs on: mobile networks (GSM, 3G/4G), enterprise IT, public and sovereign cloud, and now agentic AI systems. I take problems from a spreadsheet and a meeting to a system in production.
 
 🌐 [sukratkaushik.com](https://sukratkaushik.com) · 💼 [LinkedIn](https://www.linkedin.com/in/sukratkaushik/) · 📍 Germany
 
